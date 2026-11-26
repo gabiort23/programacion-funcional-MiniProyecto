@@ -4,6 +4,9 @@
 
 **Asignatura:** Programación Funcional y Reactiva  
 **Lenguaje:** Scala 3  
+**Materia:** Programación Funcional (Semana 8)
+**Estudiante:** Gabriela Ortega
+**Carrera:** Computación – UTPL (Tercer Ciclo)
 
 ---
 
