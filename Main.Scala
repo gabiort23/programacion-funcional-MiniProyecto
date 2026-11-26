@@ -1,20 +1,7 @@
 import scala.util.{Try, Success, Failure}
 
-/**
- * Mini Proyecto: Higher Order Functions en Criptografía
- * Asignatura: Programación Funcional y Reactiva
- */
 object CifradoHOF {
 
-  /**
-   * 1. Función de orden superior que procesa un mensaje aplicando una estrategia
-   * de cifrado sobre cada carácter de forma inmutable mediante `map`.
-   *
-   * @param mensaje Texto de entrada a transformar.
-   * @param clave   Valor entero utilizado por la estrategia de cifrado.
-   * @param cifrado Función de transformación (Char, Int) => Char.
-   * @return        Try[String] con el resultado cifrado o la excepción capturada.
-   */
   def procesarMensaje(
       mensaje: String,
       clave: Int,
